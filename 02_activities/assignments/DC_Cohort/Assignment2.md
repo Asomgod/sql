@@ -56,7 +56,8 @@ The store wants to keep customer addresses. Propose two architectures for the CU
 **HINT:** search type 1 vs type 2 slowly changing dimensions. 
 
 ```
-Your answer...
+To overwrite the data, whenever the customer's address updates, the address value is updated as well. This is type 1 SCD.
+To retain the data, a column could be added called current_address. When their address is changed, current_address is updated to no, and a new row with the new address is added. This is type 2 SCD.
 ```
 
 ***
@@ -191,5 +192,7 @@ Consider, for example, concepts of labour, bias, LLM proliferation, moderating c
 
 
 ```
-Your thoughts...
+Many of the ethical issues central to the article are that humans are inherently human – meaning that every experience that shapes them leaves a tiny bit of bias behind. This shapes the work, in this case, how they classify objects. Since LLMs are built on the back of these labelled images, any model will take the bias of the people working on it. The article discusses how Dr. Li tried to reduce bias by including known pictures in any dataset. This way, when the Turkers completed their assignments, she could clearly see how well they completed their tasks. She assumed that some not label accurately and choose all images to complete the task faster, which would maximize their profits. She could sort out those based on the known images.
+With modern LLMs like ChatGPT and image generation models like Sora, we are now in a world where the effects of bias are becoming significantly more prevalent. Early versions of these models showed heavy bias towards certain groups and ideologies, which was something that developers have tried to fix. Fundamentally, this has been a flawed attempt. For example, with Sora, many images are drawn in an anime aesthetic even when not prompted because of how common that art style is on the internet. Other tags used when prompting, such as like choosing a specific artists style, could lead to having a watermark left in the image similar to the artist’s actual signature. This is because the training data is biased towards the most common style and towards common flares in an individual artist’s catalogue. This shows the human element behind it all and why AI art can be seen as plagiarism as it takes so literally from actual artists’ work.
+Even now, much discussion is around the use of AI in video games. Many companies want to move forwards with it for a variety of reasons, but with most of the focus on saving costs. Many gamers are generally against the use of AI, especially as the video game industry has fired many developers to save costs. Many people are somewhere on the spectrum of AI can be used in games, but not many agree where the line should be drawn. Many think that using it to design final assets like in game art is too far as that is stealing from peoples’ livelihoods while using it to generate temporary assets can be acceptable. One game that uses AI in a mostly acceptable way is Arc Raiders. Initially, they hired voice actors to voice the characters in the game. These characters will point out items and points of interest. As the game expands, new items and landmarks are added. Using AI, they allow the characters to point out the new items and points of interest without having to rehire the voice actors. This allows much swifter game production at a cheaper cost. Other games are being generated as AI slop, and game developers are now afraid to talk about their ideas in fear that someone will generate code and make the game first. 
 ```
